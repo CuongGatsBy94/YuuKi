@@ -1,0 +1,12 @@
+discord.py[voice]
+yt-dlp
+psutil
+pyautogui
+python-dotenv
+colorama
+pandas
+SpeechRecognition
+wmi
+pynput
+pycaw
+pytz
